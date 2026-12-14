@@ -2,7 +2,7 @@ name: fix-php-code-style-issues
 
 on:
   push:
-    branches: [1.x]
+    branches: [2.x]
     paths:
       - '**.php'
 
