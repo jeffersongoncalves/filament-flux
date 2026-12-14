@@ -2,13 +2,13 @@ name: phpstan
 
 on:
   push:
-    branches: [1.x]
+    branches: [2.x]
     paths:
       - '**.php'
       - 'phpstan.neon'
       - '.github/workflows/phpstan.yml'
   pull_request:
-    branches: [1.x]
+    branches: [2.x]
     paths:
       - '**.php'
       - 'phpstan.neon'
